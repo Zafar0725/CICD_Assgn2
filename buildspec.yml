@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - npm install -g aws-cdk
+      - npm install
+  build:
+    commands:
+      - npm run build
+      - cdk synth
+      - cdk deploy CicdAssignment2Stack --require-approval never
+
+artifacts:
+  files:
+    - '**/*'
