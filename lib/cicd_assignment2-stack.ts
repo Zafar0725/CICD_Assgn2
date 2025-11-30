@@ -36,7 +36,8 @@ export class CicdAssignment2Stack extends cdk.Stack {
           return {
             statusCode: 200,
             body: JSON.stringify({
-              message: "Hello from Lambda 9027671!",
+              message: "Hello from Lambda 9027671 - updated via pipeline!",
+              
             }),
           };
         };
